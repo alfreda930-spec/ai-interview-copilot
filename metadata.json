@@ -1,0 +1,6 @@
+{
+  "name": "AI Interview Copilot",
+  "description": "A single-page AI Interview Copilot that provides live visual guides and STAR-structured response frameworks for simulated interviewer questions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
